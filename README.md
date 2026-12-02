@@ -57,6 +57,7 @@ This repository collects open-source tools, papers, benchmarks, and tutorials to
 
 - [Z3 Guide (Official)](https://theory.stanford.edu/~nikolaj/programmingz3.html)
 - [CVC5 Documentation](https://cvc5.github.io/docs/)
+- [z3-printable-escape-verifier](https://github.com/easoninb402/z3-printable-escape-verifier) - Minimal MIT-licensed Python/Z3 example proving satisfiability, unique solvability (`Not(solution)` -> `unsat`), and strict clue non-redundancy for a 3-entity deduction puzzle.
 
 ---
 
